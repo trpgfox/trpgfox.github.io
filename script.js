@@ -53,8 +53,8 @@
   const roll = () => {
     const n = 1 + Math.floor(Math.random() * 20);
     let line = `d20 → ${n}`;
-    if (n === 20) line += " · CRITICAL";
-    if (n === 1) line += " · FUMBLE";
+    if (n === 20) line += ", CRITICAL";
+    if (n === 1) line += ", FUMBLE";
     if (toast) {
       toast.textContent = line;
       toast.classList.add("show");
@@ -71,5 +71,5 @@
   fox?.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); roll(); });
 
   window.trpg = { roll };
-  console.log("%c trpgfox · 콘솔에서 trpg.roll() ", "font-family:monospace;color:#e8853b");
+  console.log("%c trpgfox, 콘솔에서 trpg.roll() ", "font-family:monospace;color:#e8853b");
 })();

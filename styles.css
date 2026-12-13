@@ -242,7 +242,8 @@ a.inline { color: var(--accent); border-bottom: 1px solid currentColor; }
 .p-list { display: flex; flex-direction: column; gap: 12px; }
 .p-head + .p-list { margin-top: 18px; }
 .p-list li { position: relative; padding-left: 18px; font-size: 14.5px; color: var(--text-2); }
-.p-list li::before { content: ""; position: absolute; left: 2px; top: .75em; width: 6px; height: 1px; background: var(--dim); }
+.p-list li > strong:first-child { display: block; margin-bottom: 2px; font-size: 15px; }
+.p-list li::before { content: ""; position: absolute; left: 2px; top: .7em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
 
 .cards { margin-top: 12px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .card { padding: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); }
